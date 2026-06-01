@@ -1,0 +1,20 @@
+# Gowin EDA generated output
+impl/
+*.fs
+*.vg
+*.bin
+*.binx
+*.db
+*.timing_paths
+
+# Gowin user-specific project files
+*.gprj.user
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Python / LiteX
+__pycache__/
+*.pyc
+*.pyo
+.venv/
